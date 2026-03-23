@@ -21,3 +21,7 @@ Thumbs.db
 .idea/
 .vscode/
 
+build_windows_package.sh
+build_windows_package.bat
+delivery_windows/
+jogo_medieval_windows.zip
